@@ -8,3 +8,9 @@ body {
 p {
   margin: 10px;
 }
+
+.reverse {
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
